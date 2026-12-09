@@ -1,0 +1,32 @@
+{
+	"name": "pi-btw-minimal",
+	"version": "1.0.0",
+	"description": "A single /btw side-question command for pi, modeled after OpenCode's /btw: session context, current model, no tools, answer stays out of the chat.",
+	"type": "module",
+	"license": "MIT",
+	"author": "James Cheung",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/cheung-git/pi-btw-minimal.git"
+	},
+	"homepage": "https://github.com/cheung-git/pi-btw-minimal#readme",
+	"bugs": {
+		"url": "https://github.com/cheung-git/pi-btw-minimal/issues"
+	},
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"pi-coding-agent",
+		"tui"
+	],
+	"files": [
+		"extensions",
+		"README.md",
+		"LICENSE"
+	],
+	"pi": {
+		"extensions": [
+			"./extensions/btw.ts"
+		]
+	}
+}
